@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Webpage</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-200">
+    <header class="bg-blue-200">
+        <div class="mx-auto flex justify-between items-center p-5">
+            <div>
+                <h1 class="text-4xl font-bold text-black">GadgetStore</h1>
+                <p>Leading to innovation</p>
+            </div>
+            <div class="justify-right">
+                <select id="categoryFilter" class="border rounded-md">
+                    <option value="Category">All</option>
+                    <option value="Laptop">Laptop</option>
+                    <option value="Mobile">Mobile</option>
+                    <option value="Tablet">Tablet</option>
+                </select>
+                <select id="monthFilter" class="border rounded-md">
+                    <option value="Months">Months</option>
+                    <option value="January">January</option>
+                    <option value="February">February</option>
+                    <option value="March">March</option>
+                </select>
+            </div>
+        </div>
+    </header>
+    <div class="grid grid-col-2 md:grid-cols-2 gap-6">
+            <div class="bg-white p-6 rounded justify-around mt-6 mx-6">
+                <h2 class="text-center text-black text-semibold text-xl">Total Earnings</h2>
+                <p class="text-center text-green-500">$0</p>
+            </div>
+            <div class="bg-white p-6 rounded justify-around mt-6 mx-6">
+                <h2 class="text-center text-black text-semibold text-xl">Orders</h2>
+                <p class="text-center text-purple-800">0</p>
+            </div>
+    </div>
+    <script>
+        const data=[
+            {month:"January", category:"Laptop", Total Earnings:5000, Orders:45},
+            {month:"February", category:"Mo", Total Earnings:5000, Orders:45},
+            {month:"March", category:"Laptop", Total Earnings:5000, Orders:45},
+        ];
+
+    const categoryFilter=document.getElementById("categoryFilter");
+    const monthFilter=document.getElementById("monthFilter");
+
+
+    </script>
+</body>
+</html>
